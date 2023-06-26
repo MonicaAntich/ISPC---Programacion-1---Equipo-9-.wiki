@@ -1,0 +1,8 @@
+***Programación***
+Subir el proyecto finalizado, dónde en la clase MAIN/PRINCIPAL este el menú que llame todas las funcionalidades.
+
+Subir al repositorio el vídeo expositor del proyecto(ver explicación en foto avisos).
+
+
+***Ética***
+¿Cuáles son los beneficios fiscales que tienen los desarrolladores según lo que establece la Ley de promoción del Software? ¿ Quienes son los beneficiarios?
